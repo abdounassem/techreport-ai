@@ -1,0 +1,36 @@
+{
+  "name": "TechReport AI",
+  "version": "1.0.0",
+  "description": "Le plugin Claude pour techniciens en automatisme et maintenance industrielle. Transforme tes notes brutes d'intervention en rapports techniques professionnels en quelques secondes.",
+  "author": "TechReport AI",
+  "category": "Industrie & Maintenance",
+  "commands": [
+    {
+      "trigger": "/rapport-complet",
+      "description": "Génère un rapport d'intervention technique complet",
+      "skill": "commands/rapport-complet/SKILL.md"
+    },
+    {
+      "trigger": "/diagnostic-rapide",
+      "description": "Analyse les symptômes d'une panne step-by-step",
+      "skill": "commands/diagnostic-rapide/SKILL.md"
+    },
+    {
+      "trigger": "/fiche-securite",
+      "description": "Fiche d'incident sécurité réglementaire",
+      "skill": "commands/fiche-securite/SKILL.md"
+    },
+    {
+      "trigger": "/suivi-maintenance",
+      "description": "Plan de maintenance préventive structuré",
+      "skill": "commands/suivi-maintenance/SKILL.md"
+    },
+    {
+      "trigger": "/compte-rendu-client",
+      "description": "Compte-rendu vulgarisé pour le client",
+      "skill": "commands/compte-rendu-client/SKILL.md"
+    }
+  ],
+  "language": "fr",
+  "tags": ["maintenance", "automatisme", "industrie", "rapport", "technique"]
+}
